@@ -26,6 +26,7 @@
 
 int test_wolfSSL_X509_VERIFY_PARAM(void);
 int test_wolfSSL_X509_VERIFY_PARAM_get_hostflags(void);
+int test_wolfSSL_X509_VERIFY_PARAM_openssl_values(void);
 int test_wolfSSL_X509_VERIFY_PARAM_set1_ip(void);
 int test_wolfSSL_X509_VERIFY_PARAM_set1_host(void);
 int test_wolfSSL_X509_VERIFY_PARAM_flag_values(void);
@@ -34,6 +35,8 @@ int test_wolfSSL_X509_VERIFY_PARAM_flag_values(void);
     TEST_DECL_GROUP("ossl_x509_vp", test_wolfSSL_X509_VERIFY_PARAM),           \
     TEST_DECL_GROUP("ossl_x509_vp",                                            \
                              test_wolfSSL_X509_VERIFY_PARAM_get_hostflags),    \
+    TEST_DECL_GROUP("ossl_x509_vp",                                            \
+                               test_wolfSSL_X509_VERIFY_PARAM_openssl_values), \
     TEST_DECL_GROUP("ossl_x509_vp", test_wolfSSL_X509_VERIFY_PARAM_set1_ip),   \
     TEST_DECL_GROUP("ossl_x509_vp", test_wolfSSL_X509_VERIFY_PARAM_set1_host), \
     TEST_DECL_GROUP("ossl_x509_vp", test_wolfSSL_X509_VERIFY_PARAM_flag_values)
