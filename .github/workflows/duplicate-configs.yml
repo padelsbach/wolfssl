@@ -23,7 +23,6 @@ permissions:
 jobs:
   ubuntu-22:
     name: Find duplicate configs (ubuntu-22.04)
-    if: github.repository_owner == 'wolfssl'
     runs-on: ubuntu-22.04
     timeout-minutes: 30
     steps:
@@ -50,7 +49,6 @@ jobs:
 
   ubuntu-24:
     name: Find duplicate configs (ubuntu-24.04)
-    if: github.repository_owner == 'wolfssl'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
@@ -81,7 +79,6 @@ jobs:
 
   macos:
     name: Find duplicate configs (macos-latest)
-    if: github.repository_owner == 'wolfssl'
     runs-on: macos-latest
     timeout-minutes: 30
     steps:
