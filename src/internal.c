@@ -20351,7 +20351,7 @@ static int ChainCRLCheckPastIssuer(const Signer* ca)
 /* account for verify params flag set */
 static int AdjustCMForParams(WOLFSSL* ssl)
 {
-    unsigned long flags;
+    int flags;
     WOLFSSL_X509_VERIFY_PARAM* param;
 
     param = wolfSSL_get0_param(ssl);

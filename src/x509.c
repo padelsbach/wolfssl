@@ -11752,13 +11752,12 @@ void wolfSSL_X509_VERIFY_PARAM_set_time(WOLFSSL_X509_VERIFY_PARAM *param,
 }
 
 
-unsigned long wolfSSL_X509_VERIFY_PARAM_get_flags(
-        WOLFSSL_X509_VERIFY_PARAM *param)
+int wolfSSL_X509_VERIFY_PARAM_get_flags(WOLFSSL_X509_VERIFY_PARAM *param)
 {
-    unsigned long ret = 0;
+    int ret = 0;
 
     if (param != NULL) {
-        ret = param->flags;
+        ret = (int)param->flags;
     }
 
     return ret;
